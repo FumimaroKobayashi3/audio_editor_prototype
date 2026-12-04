@@ -13,21 +13,7 @@ A fullstack web application for creating Nightcore, Daycore, and slowed + reverb
 - Frontend: React, Vite, JavaScript (ES6+), CSS3
 - DevOps: Docker / Podman (multi-stage build), Docker Compose
 
-## Project Structure
-audio_editor_prototype/
-├── back/                  # Python FastAPI backend & audio processing
-│   ├── main.py            # API routes & static frontend serving
-│   ├── audio.py           # Speed, pitch, and reverb processing pipeline
-│   └── requirements.txt
-├── front/                 # React + Vite frontend
-│   ├── src/
-│   │   ├── components/    # FileUploader, FileProcessing, themes.css
-│   │   └── App.jsx
-│   └── package.json
-├── Dockerfile             # Multi-stage build (Node + Python 3.13 + FFmpeg)
-├── docker-compose.yml     # Single-command container orchestration
-└── .dockerignore
-## Getting Started
+
 
 ### Option 1: Run with Docker / Podman (Recommended)
 No manual FFmpeg or dependency installation required.
