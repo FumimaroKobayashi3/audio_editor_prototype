@@ -1,0 +1,13 @@
+.git
+.gitignore
+README.md
+.vscode
+.idea
+**/venv/
+**/.venv/
+**/pycache/
+**/*.pyc
+back/bin/
+back/audio_upload/
+front/node_modules/
+front/dist/

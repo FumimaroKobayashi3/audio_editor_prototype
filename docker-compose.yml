@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./back/audio_upload:/app/back/audio_upload
+    restart: unless-stopped
