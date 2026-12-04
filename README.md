@@ -20,7 +20,7 @@ No manual FFmpeg or dependency installation required.
 
 1. Clone the repository:
   
-   git clone https://github.com
+   git clone https://github.com/FumimaroKobayashi3/audio_editor_prototype.git
    cd audio_editor_prototype
    
 2. Build and start the container:
@@ -39,7 +39,9 @@ Prerequisites: Python 3.13+, Node.js 18+, and FFmpeg installed on your system.
   
    cd back
    python -m venv venv
-   venv\Scripts\activate  # Linux/macOS: source venv/bin/activate
+   # Windows
+   venv\Scripts\activate  
+   # Linux/macOS: source venv/bin/activate
    pip install -r requirements.txt
    uvicorn main:var_app --reload
    
